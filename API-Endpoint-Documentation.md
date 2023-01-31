@@ -1,3 +1,7 @@
+# API Methods
+
+
+## SignIn
 The API endpoint for signing in is located at https://www.united.com/api/user/signIn. The endpoint supports POST method only.
 Request Headers:
 
