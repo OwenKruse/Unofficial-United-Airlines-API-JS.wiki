@@ -22,35 +22,36 @@ Mode:
 
 The mode option is set to cors, which stands for Cross-Origin Resource Sharing and is used to specify the mode of the request.
 
-`async function signIn(username, password, persist) {`
-  `const headers = {`
-    `"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0",`
-    `"Accept": "application/json",`
-    `"Accept-Language": "en-US",`
-    `"Content-Type": "application/json",`
-    `"X-Authorization-api": "bearer UuHDoXu9QF+aSPKENsdOnec9QdtMDivbzaii7wi2zOOhotHRmTnXnwC3fqeuJVwj4zPH3RqdRBpg9GpbWhfrkmeGgDiILYJ4sUF3OgZHtmkif79YLWUunXgPEifuPtKzIJmKuTy+QaSTJDMj10COu4gAfnNZ+gYju6tBgGCH4yYf/Mg1V34SN8VrKqMvjejg",`
-    `"Sec-Fetch-Dest": "empty",`
-    `"Sec-Fetch-Mode": "cors",`
-    `"Sec-Fetch-Site": "same-origin"`
-  `};`
+```async function signIn(username, password, persist) {
+  const headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0",
+    "Accept": "application/json",
+    "Accept-Language": "en-US",
+    "Content-Type": "application/json",
+    "X-Authorization-api": "bearer UuHDoXu9QF+aSPKENsdOnec9QdtMDivbzaii7wi2zOOhotHRmTnXnwC3fqeuJVwj4zPH3RqdRBpg9GpbWhfrkmeGgDiILYJ4sUF3OgZHtmkif79YLWUunXgPEifuPtKzIJmKuTy+QaSTJDMj10COu4gAfnNZ+gYju6tBgGCH4yYf/Mg1V34SN8VrKqMvjejg",
+    "Sec-Fetch-Dest": "empty",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Site": "same-origin"
+  };
 
-  `const body = JSON.stringify({`
-    `username: btoa(username),`
-    `password: password,`
-    `toPersist: persist`
-  `});`
+  const body = JSON.stringify({
+    username: btoa(username),
+    password: password,
+    toPersist: persist
+  });
 
-  `const response = await fetch("https://www.united.com/api/user/signIn", {`
-    `credentials: "include",`
-    `headers: headers,`
-    `referrer: "https://www.united.com/en/us",`
-    `body: body,`
-    `method: "POST",`
-    `mode: "cors"`
-  `});`
+  const response = await fetch("https://www.united.com/api/user/signIn", {
+    credentials: "include",
+    headers: headers,
+    referrer: "https://www.united.com/en/us",
+    body: body,
+    method: "POST",
+    mode: "cors"
+  });
 
-  `return await response.json();`
-`}`
+  return await response.json();
+}
+```
 
 
 
