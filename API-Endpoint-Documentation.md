@@ -28,7 +28,7 @@ The mode option is set to cors, which stands for Cross-Origin Resource Sharing a
     "Accept": "application/json",
     "Accept-Language": "en-US",
     "Content-Type": "application/json",
-    "X-Authorization-api": "bearer UuHDoXu9QF+aSPKENsdOnec9QdtMDivbzaii7wi2zOOhotHRmTnXnwC3fqeuJVwj4zPH3RqdRBpg9GpbWhfrkmeGgDiILYJ4sUF3OgZHtmkif79YLWUunXgPEifuPtKzIJmKuTy+QaSTJDMj10COu4gAfnNZ+gYju6tBgGCH4yYf/Mg1V34SN8VrKqMvjejg",
+    "X-Authorization-api": "TOKEN"
     "Sec-Fetch-Dest": "empty",
     "Sec-Fetch-Mode": "cors",
     "Sec-Fetch-Site": "same-origin"
