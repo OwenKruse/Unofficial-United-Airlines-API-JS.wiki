@@ -83,5 +83,47 @@ Response
     The response of this endpoint would contain information about the validity of the API token.
     e.g:{"data":null,"valid":true,"TokenExpiration":"3598.1294724"}
 
+## GetAccountInfo
+API Endpoint Documentation:
+
+GET https://www.united.com/api/user/accountStatus
+
+This endpoint retrieves the account status information of the user.
+
+Headers:
+
+    User-Agent: The user agent of the client making the request.
+    Accept: The expected response format is JSON.
+    Accept-Language: The language preference of the client.
+    X-Authorization-api: A bearer token used for authorization.
+    Sec-Fetch-Dest: Indicates the type of resource requested.
+    Sec-Fetch-Mode: Indicates the mode in which the resource will be requested.
+    Sec-Fetch-Site: Indicates the origin of the resource.
+
+Referrer: https://www.united.com/en/us/myunited
+
+Method: GET
+
+Function to send the fetch request:
+```async function getAccountStatus() {
+    const response = await fetch("https://www.united.com/api/user/accountStatus", {
+        "credentials": "include",
+        "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0",
+            "Accept": "application/json",
+            "Accept-Language": "en-US",
+            "X-Authorization-api": "bearer ilv/H6NRiiwggMR9Db4bE+n86/SndPRqNCkDxRGHkgckzg6bjbk9ILU8zPKaZSJHg3+yAy8+vL2AmZ2pS35Vtd6S2LSqLgEGlXoVNeB2ZOSwunW6GWrIBN09fcI8xrm6vpcQqMbVbIADcMybc8K606FP9FFjsJa9OcK7ahPF26rCePnlm9XJrIfOiH3/Nbv1",
+            "Sec-Fetch-Dest": "empty",
+            "Sec-Fetch-Mode": "cors",
+            "Sec-Fetch-Site": "same-origin"
+        },
+        "referrer": "https://www.united.com/en/us/myunited",
+        "method": "GET",
+        "mode": "cors"
+    });
+    return await response.json();
+}
+```
+
 
 
