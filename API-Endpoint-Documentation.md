@@ -57,7 +57,7 @@ The mode option is set to cors, which stands for Cross-Origin Resource Sharing a
 }
 ```
 
-Endpoint Documentation
+## Validate
 
 This endpoint is used to validate an API token.
 Request
