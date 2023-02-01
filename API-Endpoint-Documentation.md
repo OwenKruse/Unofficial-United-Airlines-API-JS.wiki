@@ -56,7 +56,7 @@ The mode option is set to cors, which stands for Cross-Origin Resource Sharing a
   return await response.json();
 }
 ```
-This endpoint also returns the token needed to use the API.
+This endpoint accepts an old token saved as a cookie and returns a new token needed to use the API.
 
 
 ## Validate
