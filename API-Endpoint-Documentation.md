@@ -146,5 +146,52 @@ Response
 
     200 OK: The request was successful and returns flight information based on the search parameters.
 
+```const fetchFlights = async (origin, destination, departDate) => {
+  const API_URL = "https://www.united.com/api/flight/FetchFlights";
+  const bearerToken = "ilv/H6NRiiwggMR9Db4bE+n86/SndPRqNCkDxRGHkgckzg6bjbk9ILU8zPKaZSJHg3+yAy8+vL2AmZ2pS35Vtd6S2LSqLgEGlXoVNeB2ZOSwunW6GWrIBN09fcI8xrm6vpcQqMbVbIADcMybc8K606FP9FFjsJa9OcK7ahPF26rCePnlm9XJrIfOiH3/Nbv1";
+  const headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0",
+    "Accept": "application/json",
+    "Accept-Language": "en-US",
+    "Content-Type": "application/json",
+    "X-Authorization-api": `bearer ${bearerToken}`,
+    "Sec-Fetch-Dest": "empty",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Site": "same-origin"
+  };
+  const referrer = "https://www.united.com/en/us/fsr/choose-flights";
+  const body = JSON.stringify({
+    SearchTypeSelection: 2,
+    SortType: "bestmatches",
+    SortTypeDescending: false,
+    Trips: [{
+      Origin: origin,
+      Destination: destination,
+      DepartDate: departDate,
+      Index: 1,
+      TripIndex: 1,
+      SearchRadiusMilesOrigin: "..."
+    }]
+  });
+  const options = {
+    credentials: "include",
+    headers,
+    referrer,
+    body,
+    method: "POST",
+    mode: "cors"
+  };
+  
+  try {
+    const response = await fetch(API_URL, options);
+    const data = await response.json();
+    return data;
+  } catch (error) {
+    console.error(error);
+    return error;
+  }
+};
+```
+
 
 
