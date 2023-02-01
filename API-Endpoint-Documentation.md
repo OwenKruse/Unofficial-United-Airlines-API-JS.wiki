@@ -70,7 +70,7 @@ Request
         User-Agent: User agent of the client making the request
         Accept: Type of data that the client is expecting in response (e.g. application/json)
         Accept-Language: Language preference of the client
-        X-Authorization-api: API token to be validated (e.g. bearer ilv/H6NRiiwggMR9Db4bE+n86/SndPRqNCkDxRGHkgckzg6bjbk9ILU8zPKaZSJHg3+yAy8+vL2AmZ2pS35Vtd6S2LSqLgEGlXoVNeB2ZOSwunW6GWrIBN09fcI8xrm6vpcQqMbVbIADcMybc8K606FP9FFjsJa9OcK7ahPF26rCePnlm9XJrIfOiH3/Nbv1)
+        X-Authorization-api: API token to be validated)
         Sec-Fetch-Dest: The type of request being made (e.g. empty)
         Sec-Fetch-Mode: Mode of request (e.g. cors)
         Sec-Fetch-Site: The site of the request (e.g. same-origin)
