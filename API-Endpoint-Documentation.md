@@ -124,6 +124,27 @@ Function to send the fetch request:
     return await response.json();
 }
 ```
+## Fetch Flights
+Request
+
+    Method: POST
+    Endpoint URL: https://www.united.com/api/flight/FetchFlights
+    Request Body: JSON string representing the search parameters (e.g. origin, destination, departure date, etc.)
+
+Headers
+
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0
+    Accept: application/json
+    Accept-Language: en-US
+    Content-Type: application/json
+    X-Authorization-api: bearer ilv/H6NRiiwggMR9Db4bE+n86/SndPRqNCkDxRGHkgckzg6bjbk9ILU8zPKaZSJHg3+yAy8+vL2AmZ2pS35Vtd6S2LSqLgEGlXoVNeB2ZOSwunW6GWrIBN09fcI8xrm6vpcQqMbVbIADcMybc8K606FP9FFjsJa9OcK7ahPF26rCePnlm9XJrIfOiH3/Nbv1
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+
+Response
+
+    200 OK: The request was successful and returns flight information based on the search parameters.
 
 
 
