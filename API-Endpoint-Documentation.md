@@ -193,5 +193,23 @@ Response
 };
 ```
 
+The header information in the body of the request specifies various properties of the request being sent to the server. Some of these properties include:
+
+    Request method: POST
+    Request URI: /api/flight/FetchFlights
+    HTTP protocol version: HTTP/2
+    Host: [www.united.com](http://www.united.com/)
+    User-Agent: a string indicating the client software and operating system being used to make the request
+    Accept: application/json
+    Accept-Language: en-US
+    Accept-Encoding: gzip, deflate, br
+    Content-Type: application/json
+    Content-Length: 1162
+    Referer: the URL of the page that linked to the requested URL
+    X-Authorization-api: (empty value)
+    Origin: https://www.united.com/
+    Connection: keep-alive
+    Various cookies (bm_sz, newHP, akacd_NS_AB, etc.) that may be used for tracking, authentication, or personalization purposes.
+
 
 
